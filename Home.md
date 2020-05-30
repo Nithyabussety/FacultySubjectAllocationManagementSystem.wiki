@@ -1,1 +1,9 @@
 Welcome to the [FacultySubjectAllocationManagementSystem](https://drive.google.com/open?id=11CljNVH7w-cqaXvsMPyvIneH04mu4R3H) wiki!
+![Home Page:](https://drive.google.com/file/d/1WdfaDICBTNpaeuYNbmipK8i8-Kb6jnoe/view?usp=sharing)
+![Admin Login Page:](https://drive.google.com/file/d/1QeKxNWeP8pR3Dq9QcLAXOBHR0K9NfJcy/view?usp=sharing)
+![Admin Dashboard:](https://drive.google.com/file/d/1PN9-g88z-Yn0_8aguSG35gw2mnaepRtA/view?usp=sharing)AZ
+![Add Teachers Page:](https://drive.google.com/file/d/1UJvLyu6XRXL1GP2BMWsMlXUvphbV8YD5/view?usp=sharing)
+![ Admin Profile Page:](https://drive.google.com/file/d/11x6j1lnKyRCqnBJDK4V5doArio4l01vI/view?usp=sharing)
+![Priority Page:](https://drive.google.com/file/d/1sRlHZYC4QRy7xH1Fjt5f0dHa0_uK0oqB/view?usp=sharing)
+![ Faculty Priority Entry Page:](https://drive.google.com/file/d/1j26Ek5jR8ROEEmIAHT3EVduj5tVIRZzc/view?usp=sharing)
+![ Change Password Page:](https://drive.google.com/file/d/1obrCNeqKtT5laL9-h4VXFvnLsADTyTfC/view?usp=sharing)
